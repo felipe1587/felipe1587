@@ -99,34 +99,9 @@ Abaixo está um panorama dos repositórios identificados na conta. Os links leva
 
 ---
 
-## 📚 Linguagens de programação — o que utilizo e onde se aplicam
+## 💻 Linguagens de programação
 
-Esta seção explica as linguagens presentes no conjunto de projetos e tecnologias apresentados. A presença de uma linguagem no portfólio não significa que todos os repositórios a utilizem nem que o nível de domínio seja igual em todas elas.
-
-| Linguagem | Aplicação |
-|---|---|
-| **Rust** | Sistemas de alto desempenho, serviços, infraestrutura, segurança de memória e componentes centrais. Aparece em projetos como Pay Network e Vytron. |
-| **C++** | Desenvolvimento de baixo nível, engines, gerenciamento de recursos e aplicações 3D. É a base documentada da Fordryx Engine (C++20). |
-| **Go (Golang)** | APIs, microsserviços, serviços de identidade, concorrência e componentes de backend. Utilizada em projetos como Império Identity Service e Sexytrix. |
-| **TypeScript** | JavaScript com tipagem estática; usado para aplicações web, bibliotecas, APIs e contratos mais seguros. Presente no Scanner Core e em aplicações do ecossistema. |
-| **JavaScript** | Lógica de aplicações web e backend, automações e ferramentas executadas no ecossistema Node.js. |
-| **Python** | Automação, scripts, prototipagem, processamento de dados e ferramentas auxiliares. Também aparece em repositórios experimentais e legados. |
-| **Solidity** | Linguagem de contratos inteligentes para a Ethereum Virtual Machine (EVM), aplicável a regras e operações executadas em blockchain. |
-| **SQL** | Consultas, modelagem relacional, transações, índices, migrations e persistência em bancos como PostgreSQL e MySQL. |
-| **Bash / Shell** | Automação de tarefas, scripts de desenvolvimento, configuração de ambientes e rotinas de build e operação em sistemas Unix/Linux. |
-| **HTML5** | Estrutura semântica e conteúdo das interfaces web. |
-| **CSS3** | Estilização, layouts responsivos, animações e apresentação visual das aplicações. |
-| **Java** | Linguagem de propósito geral para aplicações, serviços e sistemas corporativos; constava na stack informada na versão anterior do perfil. |
-| **PHP** | Desenvolvimento web e backend, integração com bancos de dados e aplicações server-side; constava na stack informada na versão anterior do perfil. |
-
-### Tecnologias relacionadas que não são linguagens
-
-- **Node.js:** runtime para executar JavaScript e TypeScript no servidor.
-- **React / Next.js:** tecnologias para construção de interfaces e aplicações web.
-- **NestJS / Express / FastAPI / Flask:** frameworks para desenvolvimento de serviços e APIs.
-- **PostgreSQL / MySQL / MongoDB / Redis:** tecnologias de armazenamento e gerenciamento de dados.
-- **Docker / Linux / AWS / Cloudflare:** ferramentas e plataformas de infraestrutura e operação.
-- **CMake / Cargo / npm:** ferramentas de build, dependências e gerenciamento de projetos.
+Rust • C++ • Go • TypeScript • JavaScript • Python • Solidity • SQL • Bash • Java • PHP • HTML5 • CSS3
 
 ---
 
